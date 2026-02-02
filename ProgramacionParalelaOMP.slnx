@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProgramacionParalelaOMP/ProgramacionParalelaOMP.vcxproj" Id="854b85d4-96cf-44cd-9c60-43c011c3e9fc" />
+</Solution>

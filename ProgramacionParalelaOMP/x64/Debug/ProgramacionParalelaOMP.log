@@ -1,0 +1,4 @@
+﻿  ProgramacionParalelaOMP.cpp
+C:\Users\Francisco\Documents\Personales\MNA\CloudComputing\Projects\ProgramacionParalelaOMP\ProgramacionParalelaOMP\ProgramacionParalelaOMP.cpp(27,18): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Francisco\Documents\Personales\MNA\CloudComputing\Projects\ProgramacionParalelaOMP\ProgramacionParalelaOMP\ProgramacionParalelaOMP.cpp(28,24): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  ProgramacionParalelaOMP.vcxproj -> C:\Users\Francisco\Documents\Personales\MNA\CloudComputing\Projects\ProgramacionParalelaOMP\x64\Debug\ProgramacionParalelaOMP.exe
